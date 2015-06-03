@@ -3,7 +3,7 @@
 This tutorial shows how to download the North American Regional Reanalysis
 data for a give space-time domain.
 
-Most of the work is done by [getNARR.py](../../sunpy/DataDownload/getNARR.py).
+Most of the work is done by [getNARR.py](../blob/master/DataDownload/getNARR.py).
 
 This script can be found in the [Lake Michigan SUNTANS example](https://github.com/ofringer/suntans/tree/quad-netcdf-debug/examples/lakemichigan).
 
