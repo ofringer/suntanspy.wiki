@@ -3,9 +3,9 @@
 Here you will find links to various tutorials for using the SUNTANS-python toolbox.
 
 ## Outline:
- - [Model setup](#Model setup)
- - [Model post-processing](#Model post-processing)
- - [Miscellaneous](#Miscellaneous (Non-SUNTANS stuff))
+ - [Model setup](#model-setup)
+ - [Model post-processing](#model-post-processing)
+ - [Miscellaneous](#miscellaneous)
 
 #Model setup
 ***
@@ -73,8 +73,10 @@ Here you will find links to various tutorials for using the SUNTANS-python toolb
  - Computing higher-order variables
  - Harmonic (tidal) analysis
 
-#Miscellaneous (Non-SUNTANS stuff)
+#Miscellaneous 
 ***
+
+Non-SUNTANS stuff
 
 ## Downloading observations
  
