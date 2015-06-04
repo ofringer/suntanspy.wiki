@@ -109,6 +109,6 @@ IC.oceanmodel2ic(romsfile, setUV=setUV, seth = False, convert2utm=True)
 ```
 
 Most of the work here is done by the `Interp4D` class in [interpXYZ.py](../blob/master/Utils/interpXYZ.py) and
-the `get_metocean_local` function in [mythredds.py](../blob/master/DataDownlad/mythredds.py).
+the `get_metocean_local` function in [mythredds.py](../blob/master/DataDownload/mythredds.py).
 
 ##Generate initial conditions using an existing simulation

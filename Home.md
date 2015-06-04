@@ -43,7 +43,7 @@ Here you will find links to various tutorials for using the SUNTANS-python toolb
 ## Atmospheric forcing
 
  - Create an idealized NetCDF met file 
- - [[Create a NetCDF met file from NARR model | downloadNARR]]
+ - [[Create a NetCDF met file from NARR model | metdata]]
  - Create a NetCDF met file using observations
 
 ## All-in-one driver script examples
