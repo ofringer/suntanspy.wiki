@@ -7,7 +7,7 @@ Here you will find links to various tutorials for using the SUNTANS-python toolb
  - [Model post-processing](#Model post-processing)
  - [Miscellaneous](#Miscellaneous (Non-SUNTANS stuff))
 
-# Model setup
+#Model setup
 ***
 ## Grid generation
 
@@ -51,7 +51,7 @@ Here you will find links to various tutorials for using the SUNTANS-python toolb
  - San Francisco Bay example
  - Galveston Bay example
 
-# Model post-processing
+#Model post-processing
 ***
  - Introduction to sunpy.py classes
 
@@ -73,7 +73,7 @@ Here you will find links to various tutorials for using the SUNTANS-python toolb
  - Computing higher-order variables
  - Harmonic (tidal) analysis
 
-# Miscellaneous (Non-SUNTANS stuff)
+#Miscellaneous (Non-SUNTANS stuff)
 ***
 
 ## Downloading observations
