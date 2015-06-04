@@ -11,7 +11,7 @@ Here you will find links to various tutorials for using the SUNTANS-python toolb
 ***
 ## Grid generation
 
- - Setting up the TOM python library
+ - [Setting up the TOM python library](https://github.com/rustychris/stomel)
  - Creating TOM input files with QGIS
  - Creating TOM input files for an idealized domain
  - Running TOM with a python script
@@ -25,7 +25,7 @@ Here you will find links to various tutorials for using the SUNTANS-python toolb
 
 ## Initial conditions
 
- - Generating idealized initial conditions
+ - [Generate idealized initial conditions](initialconditions#generate-idealized-initial-conditions)
  - Generate initial conditions using an existing simulation
  - Generate initial conditions using ROMS
  - Generate initial conditions using HYCOM
