@@ -20,6 +20,63 @@ print dir(IC)
 
 ##Generate idealized initial conditions
 
+This tutorial is taken from the [San Francisco Bay example](https://github.com/ofringer/suntans/blob/quad-netcdf-debug/examples/sfbay-3d/scripts/suntans_driver_3d.py).
+
+The following code uses an analytical function to intialize the temperature and 
+salinity fields in San Francisco Bay.
+
+```python
+
+import numpy as np
+
+icfile = 'SFBay3D_IC.nc' # Initial condition netcdf file name
+
+h0 = -5.0 # initial free surface elevation
+
+# Initialise the class
+IC = InitialCond(suntanspath,starttime)
+
+#Set the depth
+IC.dv = grd.dv
+
+# the initial condition arrays are stored in the following fields in the class:
+#   h, uc, vc, T, S
+#
+# uc, vc, T and S have dimensions [1, Nk, Nc]
+# h has dimensions [1, Nc]
+
+# We want to set h to constant (other fields are zero by default)
+IC.h[:] = h0
+
+# Now set T and S based on analytical functions
+def returnSalinity(x,y):
+    x0 = 5.7e5
+    S = 32.0*0.5*(1.0+np.tanh(-(x-x0)/1e4))
+    S[y<4.2e6] = 32.
+    return S
+		
+def returnTemperature(x,y):
+    x0 = 545691.
+    y0 = 4185552.
+    R = 1000.
+    T = np.zeros_like(x)
+    ind = (x-x0)**2 + (y-y0)**2 < R*R
+    T[ind] = 1.0
+    return T
+
+S = returnSalinity(IC.xv,IC.yv) # returns a 1-D array length Nc
+T = returnTemperature(IC.xv,IC.yv)
+
+# Now fill in the values in the array
+for k in range(IC.Nkmax):
+    IC.T[:,k,:] = T
+    IC.S[:,k,:] = S
+
+# Write the initial condition file
+IC.writeNC(suntanspath+'/'+icfile)
+
+```
+
 ##Generate initial conditions using ROMS
 
 ##Generate initial conditions using HYCOM
