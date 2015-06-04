@@ -26,9 +26,9 @@ Here you will find links to various tutorials for using the SUNTANS-python toolb
 ## Initial conditions
 
  - [Generate idealized initial conditions](initialconditions#generate-idealized-initial-conditions)
+ - [Generate initial conditions using ROMS](initialconditions#generate-initial-conditions-using-roms)
+ - [Generate initial conditions using HYCOM](initialconditions#generate-initial-conditions-using-hycom)
  - Generate initial conditions using an existing simulation
- - Generate initial conditions using ROMS
- - Generate initial conditions using HYCOM
 
 ## Boundary conditions
  

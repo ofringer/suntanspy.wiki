@@ -79,6 +79,35 @@ IC.writeNC(suntanspath+'/'+icfile)
 
 ##Generate initial conditions using ROMS
 
+The `InitialCond` class has a method called `roms2ic`. This is simply called via
+
+```python
+romsfile = '/path/to/roms_netcdf.nc' # ROMS netcdf file
+setUV = False # Option to use roms velocity data
+seth = False # Option to use ROMS free surface
+
+IC.roms2ic(romsfile, setUV=setUV, seth = False) 
+```
+
+Most of the heavy lifting is dealt with by [romsio.py](../blob/master/DataIO/romsio.py).
+
+To download ROMS model data see the [opendap tutorial](opendap#roms)
+
 ##Generate initial conditions using HYCOM
+
+Similar to ROMS, other ocean models can be interpolated onto a
+SUNTANS grid to create initial condition data. The `InitialCond` class has a method called `oceanmodel2ic`.
+
+To download some model data see [here](opendap#hycom-global)
+
+```python
+hycomfile = '/path/to/hycom_netcdf.nc' # ROMS netcdf file
+setUV = False # Option to use roms velocity data
+seth = False # Option to use ROMS free surface
+
+IC.oceanmodel2ic(romsfile, setUV=setUV, seth = False, convert2utm=True) 
+```
+
+```
 
 ##Generate initial conditions using an existing simulation
