@@ -3,9 +3,9 @@
 Here you will find links to various tutorials for using the SUNTANS-python toolbox.
 
 ## Outline:
- - Model setup(# Model setup)
- - Model post-processing(# Model post-processing)
- - Miscellaneous(# Miscellaneous (Non-SUNTANS stuff))
+ - [Model setup](# Model setup)
+ - [Model post-processing](# Model post-processing)
+ - [Miscellaneous](# Miscellaneous (Non-SUNTANS stuff))
 
 # Model setup
 ***
