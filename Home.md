@@ -65,8 +65,8 @@ Here you will find links to various tutorials for using the SUNTANS-python toolb
 
 ## Particle tracking
  
- - Running a particle tracking model with SUNTANS output
- - Visualizing particles
+ - [Running a particle tracking model with SUNTANS output](particletracking#running-the-particle-tracking-code)
+ - [Visualizing particles](particletracking#visualizing-the-output)
  
 ## Analysis
 
