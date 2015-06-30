@@ -92,6 +92,6 @@ Non-SUNTANS stuff
 
 ## Numerical model OpenDAP download
 
- - ROMS example
- - HYCOM ocean model example
- - GFS weather model
+ - [ROMS example](opendap#roms)
+ - [HYCOM ocean model example](opendap#hycom)
+ - [GFS weather model](opendap#gfs)
